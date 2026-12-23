@@ -1782,7 +1782,7 @@ a.recommended_spotlight.wishlist_recommendation .ds_flag.ds_wishlist_flag {
 
 .market_escrow_sale_banner {
 	display: block;
-	background: url( 'http://cdn.akamai.steamstatic.com/store/promo/twofactor/escrow_market_sale_banner.png' ) center top no-repeat;
+	background: url( 'assets/escrow_market_sale_banner_e307c603.png' ) center top no-repeat;
 	max-width: 941px;
 	height: 137px;
 	margin: 0 auto 40px auto;
