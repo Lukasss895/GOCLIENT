@@ -185,7 +185,13 @@ body.v6 #footer.small_footer {
 	top: auto;
 	bottom: auto;
 	clear: both;
-	margin-top: 90px;
+	margin-top: 0;
+}
+
+/* Set the hardware banner down onto the footer area instead of leaving it floating. */
+.hardware_promo_callout {
+	margin-top: 70px;
+	margin-bottom: 0;
 }
 
 .perf_timing_data {
