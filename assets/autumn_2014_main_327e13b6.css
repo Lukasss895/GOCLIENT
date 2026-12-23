@@ -1223,3 +1223,33 @@ body.v6 .page_content.browseOptions
 	margin-left: 10px;
 
 }
+
+/* GOCLIENT hardware cards: prevent image/text overlap and keep both cards aligned. */
+.hardware_promo_callout .btn {
+	box-sizing: border-box;
+	width: 260px;
+	height: 165px;
+	margin: 10px 6px 0;
+	padding: 0;
+	text-align: center;
+}
+.hardware_promo_callout .btn > img,
+.hardware_promo_callout .btn.controller > img,
+.hardware_promo_callout .btn.link > img {
+	position: static;
+	display: block;
+	width: auto;
+	height: 92px;
+	max-width: 210px;
+	object-fit: contain;
+	margin: 8px auto 0;
+}
+.hardware_promo_callout .btn.controller > img {
+	height: 112px;
+	margin-top: 2px;
+}
+.hardware_promo_callout .btn > div {
+	padding: 5px 4px 0;
+	line-height: 22px;
+	white-space: nowrap;
+}
